@@ -1,0 +1,9 @@
+
+node_modules/
+
+.env
+# Environment variables for backend
+.env.local
+.env.development
+.env.production
+.env.test
